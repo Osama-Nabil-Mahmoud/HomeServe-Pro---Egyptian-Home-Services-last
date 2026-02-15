@@ -1,5 +1,5 @@
 {
-  "name": "HomeServe Pro - Egyptian Home Services last",
+  "name": "HomeServe Pro - Egyptian Home Services",
   "description": "Professional home services booking platform in Egypt with bilingual support (Arabic/English), WhatsApp integration, and a modern design.",
   "requestFramePermissions": [
     "geolocation"
